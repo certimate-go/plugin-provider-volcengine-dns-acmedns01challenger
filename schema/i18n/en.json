@@ -1,4 +1,14 @@
 {
   "plugin.volcengine-dns.name": "Volcano Engine - DNS",
-  "plugin.volcengine-dns.description": "DNS-01 via Volcano Engine DNS."
+  "plugin.volcengine-dns.description": "DNS-01 via Volcano Engine DNS.",
+  "plugin.volcengine-dns.access.name": "Volcengine",
+  "plugin.volcengine-dns.access.accessKeyId.label": "VolcEngine AccessKeyID",
+  "plugin.volcengine-dns.access.accessKeyId.placeholder": "Please enter VolcEngine AccessKeyID",
+  "plugin.volcengine-dns.access.accessKeyId.tooltip": "For more information, see <a href=\"https://www.volcengine.com/docs/6291/65568\" target=\"_blank\">https://www.volcengine.com/docs/6291/65568</a>",
+  "plugin.volcengine-dns.access.secretAccessKey.label": "VolcEngine SecretAccessKey",
+  "plugin.volcengine-dns.access.secretAccessKey.placeholder": "Please enter VolcEngine SecretAccessKey",
+  "plugin.volcengine-dns.access.secretAccessKey.tooltip": "For more information, see <a href=\"https://www.volcengine.com/docs/6291/65568\" target=\"_blank\">https://www.volcengine.com/docs/6291/65568</a>",
+  "plugin.volcengine-dns.access.projectName.label": "VolcEngine project ID",
+  "plugin.volcengine-dns.access.projectName.placeholder": "Please enter VolcEngine project ID",
+  "plugin.volcengine-dns.access.projectName.tooltip": "For more information, see <a href=\"https://www.volcengine.com/docs/6649/94336\" target=\"_blank\">https://www.volcengine.com/docs/6649/94336</a>"
 }

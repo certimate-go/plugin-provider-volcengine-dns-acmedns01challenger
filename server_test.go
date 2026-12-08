@@ -144,7 +144,7 @@ func TestDNSChallengeSubprocess(t *testing.T) {
 		t.Fatalf("unexpected propagation timing: %+v, %v", timing, err)
 	}
 	schema, err := session.GetConfigSchema(t.Context())
-	if err != nil || len(schema.AccessSchemaJSON) != 0 || len(schema.ProviderSchemaJSON) == 0 {
+	if err != nil || len(schema.AccessSchemaJSON) == 0 || len(schema.ProviderSchemaJSON) == 0 {
 		t.Fatalf("plugin schema: %+v, %v", schema, err)
 	}
 
