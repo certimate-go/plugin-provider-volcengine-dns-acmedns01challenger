@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "volcengine",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "accessKeyId",
+        "valueType": "text",
+        "labelKey": "plugin.volcengine-dns.access.accessKeyId.label",
+        "placeholderKey": "plugin.volcengine-dns.access.accessKeyId.placeholder",
+        "tooltipKey": "plugin.volcengine-dns.access.accessKeyId.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "autoComplete": "new-password",
+        "required": true
+      },
+      {
+        "name": "secretAccessKey",
+        "valueType": "secret",
+        "labelKey": "plugin.volcengine-dns.access.secretAccessKey.label",
+        "placeholderKey": "plugin.volcengine-dns.access.secretAccessKey.placeholder",
+        "tooltipKey": "plugin.volcengine-dns.access.secretAccessKey.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "secret": true,
+        "autoComplete": "new-password",
+        "required": true
+      },
+      {
+        "name": "projectName",
+        "valueType": "text",
+        "labelKey": "plugin.volcengine-dns.access.projectName.label",
+        "placeholderKey": "plugin.volcengine-dns.access.projectName.placeholder",
+        "tooltipKey": "plugin.volcengine-dns.access.projectName.tooltip",
+        "tooltipHtml": true,
+        "allowClear": true
+      }
+    ]
+  }
+}

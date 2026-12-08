@@ -1,4 +1,14 @@
 {
   "plugin.volcengine-dns.name": "火山引擎 - 云解析 DNS",
-  "plugin.volcengine-dns.description": "通过火山引擎云解析 DNS 完成 DNS-01 验证。"
+  "plugin.volcengine-dns.description": "通过火山引擎云解析 DNS 完成 DNS-01 验证。",
+  "plugin.volcengine-dns.access.name": "火山引擎",
+  "plugin.volcengine-dns.access.accessKeyId.label": "火山引擎 AccessKeyID",
+  "plugin.volcengine-dns.access.accessKeyId.placeholder": "请输入火山引擎 AccessKeyID",
+  "plugin.volcengine-dns.access.accessKeyId.tooltip": "这是什么？请参阅 <a href=\"https://www.volcengine.com/docs/6291/65568\" target=\"_blank\">https://www.volcengine.com/docs/6291/65568</a>",
+  "plugin.volcengine-dns.access.secretAccessKey.label": "火山引擎 SecretAccessKey",
+  "plugin.volcengine-dns.access.secretAccessKey.placeholder": "请输入火山引擎 SecretAccessKey",
+  "plugin.volcengine-dns.access.secretAccessKey.tooltip": "这是什么？请参阅 <a href=\"https://www.volcengine.com/docs/6291/65568\" target=\"_blank\">https://www.volcengine.com/docs/6291/65568</a>",
+  "plugin.volcengine-dns.access.projectName.label": "火山引擎项目名称（可选）",
+  "plugin.volcengine-dns.access.projectName.placeholder": "请输入火山引擎项目名称",
+  "plugin.volcengine-dns.access.projectName.tooltip": "这是什么？请参阅 <a href=\"https://www.volcengine.com/docs/6649/94336\" target=\"_blank\">https://www.volcengine.com/docs/6649/94336</a>"
 }

@@ -29,11 +29,12 @@ func main() {
 
 func (*server) GetMetadata(context.Context) (*plugin.Metadata, error) {
 	return &plugin.Metadata{
-		ProviderType:       providerType,
-		AccessProviderType: "volcengine",
-		ProtocolVersion:    plugin.ProtocolVersion,
-		Capability:         plugin.CapabilityDns,
-		DisplayNameKey:     "plugin." + providerType + ".name",
+		ProviderType:         providerType,
+		AccessProviderType:   "volcengine",
+		ProtocolVersion:      plugin.ProtocolVersion,
+		Capability:           plugin.CapabilityDns,
+		DisplayNameKey:       "plugin." + providerType + ".name",
+		AccessDisplayNameKey: "plugin." + providerType + ".access.name",
 	}, nil
 }
 
@@ -53,6 +54,10 @@ func (*server) RuntimeConfig(context.Context) (json.RawMessage, error) {
 }
 
 func (*server) GetConfigSchema(context.Context) (*plugin.ConfigSchema, error) {
+	access, err := plugin.LoadAccessSchema(schemaFS)
+	if err != nil {
+		return nil, err
+	}
 	config, err := plugin.LoadProviderSchema(schemaFS)
 	if err != nil {
 		return nil, err
@@ -61,5 +66,5 @@ func (*server) GetConfigSchema(context.Context) (*plugin.ConfigSchema, error) {
 	if err != nil {
 		return nil, err
 	}
-	return &plugin.ConfigSchema{ProviderSchemaJSON: config, I18n: i18n}, nil
+	return &plugin.ConfigSchema{AccessSchemaJSON: access, ProviderSchemaJSON: config, I18n: i18n}, nil
 }
