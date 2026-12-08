@@ -1,0 +1,66 @@
+{
+  "provider_type": "volcengine-dns",
+  "repository": "certimate-go/plugin-provider-volcengine-dns-acmedns01challenger",
+  "version": "0.1.2",
+  "tag": "v0.1.2",
+  "source_commit": "a7dfd00c38488ee54090e803f4d32f53e55183fd",
+  "build_run_id": "48009825479",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6258916,
+      "sha256": "1a25ec5d1f1d90b6ba734b6d9637562db267a956ba1a410196e0f06a530f2add"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5897464,
+      "sha256": "e793af1007e453765eaaa49e128d09115f152bbcf8dfcfebf8234b85ed00b483"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6218344,
+      "sha256": "0c78e45bed2740a22085f8f92f022d6d1b7aa69247d1705e8a9c62a87bdec15b"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5894696,
+      "sha256": "ce981e4f6933a1fd32cfaada7b4c9add0e3f52c903898e36adbee4ee2381440b"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5645764,
+      "sha256": "a856f75b8658ea6714eaac35b7664c9ad6f287b0bfeb594e3b0cacd93d5bb110"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5982357,
+      "sha256": "834cff48f44dbea33cb7f26342951a415c3d3ac59a559d9e153c937643c7c69a"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6366399,
+      "sha256": "eb4dbb569f7522c3d797995e2fcfc3772a5ed0bfb155077dee0514b45e913698"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5726384,
+      "sha256": "92a5d8571cf0df7189c37d70d39dc3fb38cb118e34cdb48399835450b23acd32"
+    }
+  ]
+}
